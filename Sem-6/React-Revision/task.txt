@@ -1,0 +1,5 @@
+1.What and why React component? How to create React component? (example)
+2. Explain what React component are and why they are essential in React developement?
+React components is a resuable,self-contained building block of a user interface.
+3. Create a simple React component named HelloWorld that renders a greeting message.
+4. Create a react application that uses the HelloWorld component created in the previous problem and renders it in the root of the application.
